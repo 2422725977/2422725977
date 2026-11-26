@@ -1,8 +1,15 @@
 <div align="center">
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=2F81F7&height=140&section=header" alt="" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/2422725977/2422725977/main/assets/hero-dark.svg" />
+  <img src="https://raw.githubusercontent.com/2422725977/2422725977/main/assets/hero-light.svg" alt="xi — Android RE · Protocol Automation · RAG · Quant" width="720" />
+</picture>
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=2F81F7&center=true&vCenter=true&width=620&lines=Android+RE+%C2%B7+Protocol+Automation;RAG+Agents+%C2%B7+Local-first+Knowledge+Base;Vectorized+%2B+Event-driven+Backtesting" alt="Typing SVG" />
 
-**xi** · 做移动端逆向与协议自动化，也写本地优先的 RAG Agent 和量化回测工具。
+做移动端逆向与协议自动化，也写本地优先的 RAG Agent 和量化回测工具。
 
 [个人主页](https://codexi.cn) · [个人项目 lepao](https://lepao.codexi.cn/)
 
@@ -36,6 +43,13 @@
 </p>
 
 **逆向**：jadx · Frida · mitmproxy · Ghidra　**AI**：OpenAI 兼容端点 · BM25 · 向量检索　**数据**：NumPy · Pandas
+
+## 🌆 Contributions in 3D
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/2422725977/2422725977/main/profile-3d-contrib/profile-night-view.svg" />
+  <img src="https://raw.githubusercontent.com/2422725977/2422725977/main/profile-3d-contrib/profile-green-animate.svg" alt="3D contribution graph" width="100%" />
+</picture>
 
 ## 🐍 Contributions
 
