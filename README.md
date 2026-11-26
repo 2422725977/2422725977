@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=2F81F7&height=140&section=header" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2F81F7,100:6F42C1&height=120&section=header" alt="" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/2422725977/2422725977/main/assets/hero-dark.svg" />
