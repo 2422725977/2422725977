@@ -9,7 +9,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=2F81F7&center=true&vCenter=true&width=620&lines=Android+RE+%C2%B7+Protocol+Automation;RAG+Agents+%C2%B7+Local-first+Knowledge+Base;Vectorized+%2B+Event-driven+Backtesting" alt="Typing SVG" />
 
-做移动端逆向与协议自动化，也写本地优先的 RAG Agent 和量化回测工具。
+做逆向与协议自动化，也写 RAG Agent 和量化回测。
 
 [个人主页](https://codexi.cn) · [个人项目 lepao](https://lepao.codexi.cn/)
 
@@ -17,7 +17,7 @@
 
 ## 🔭 Focus
 
-- **Android 逆向**：梆梆加固脱壳取真 dex，Flutter / Dart AOT 快照做字段级取证，配 Frida 观测脚本与 HTTP 重放，把客户端逻辑还原成可复跑的协议实现
+- **逆向**：梆梆加固脱壳取真 dex，Flutter / Dart AOT 快照做字段级取证，配 Frida 观测脚本与 HTTP 重放，把客户端逻辑还原成可复跑的协议实现
 - **协议自动化**：抓包与静态证据对照定位入口，先验证校验在本地还是服务端（学习通签到的 `enc` 就是纯本地 MD5），再决定纯协议提交
 - **本地优先 RAG**：向量 + BM25 混合检索、回答带可溯源引用，自研不到 100 行的 Agent Harness 驱动工具调用与多轮流式输出
 - **量化回测**：向量化与事件驱动两个引擎共用同一套信号、互为交叉校验，Walk-Forward 与稳健性检验，严格 T+1、无未来函数
