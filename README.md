@@ -9,7 +9,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=2F81F7&center=true&vCenter=true&width=620&lines=Android+RE+%C2%B7+Protocol+Automation;RAG+Agents+%C2%B7+Local-first+Knowledge+Base;Vectorized+%2B+Event-driven+Backtesting" alt="Typing SVG" />
 
-做逆向与协议自动化，也写 RAG Agent 和量化回测。
+做逆向与协议自动化，也写机器学习，RAG Agent 和量化回测。
 
 [个人主页](https://codexi.cn) · [个人项目 lepao](https://lepao.codexi.cn/)
 
