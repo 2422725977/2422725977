@@ -57,7 +57,6 @@
 
   <rect x="1" y="1" width="838" height="240" rx="20" fill="#FFFFFF" stroke="#E8EAED"/>
   <g clip-path="url(#pipe-cardclip)">
-    <rect x="1" y="1" width="838" height="2.5" fill="url(#pipe-rainbow-wide)"/>
     <circle cx="90" cy="45" r="145" fill="url(#pipe-orb-l)"/>
     <circle cx="755" cy="195" r="150" fill="url(#pipe-orb-r)"/>
   </g>

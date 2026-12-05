@@ -227,18 +227,12 @@ def render_svg(calendar: dict) -> str:
       <stop offset="50%" stop-color="#24C1E0" stop-opacity="0.10"/>
       <stop offset="100%" stop-color="#A142F4" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="pulse-cardclip">
-      <rect x="1" y="1" width="838" height="230" rx="20"/>
-    </clipPath>
     <clipPath id="pulse-plotclip">
       <rect x="40" y="54" width="760" height="134" rx="4"/>
     </clipPath>
   </defs>
 
   <rect x="1" y="1" width="838" height="230" rx="20" fill="#FFFFFF" stroke="#E8EAED"/>
-  <g clip-path="url(#pulse-cardclip)">
-    <rect x="1" y="1" width="838" height="2.5" fill="url(#pulse-rainbow-wide)"/>
-  </g>
 
   <g transform="translate(31, 30)">
     <path d="M 0,-7 Q 0,0 7,0 Q 0,0 0,7 Q 0,0 -7,0 Q 0,0 0,-7 Z" fill="url(#pulse-rainbow-wide)"/>
