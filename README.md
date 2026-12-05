@@ -24,24 +24,24 @@ Building local-first 3B–4B specialist models with millisecond deterministic gu
 <table>
   <tr>
     <td width="50%" valign="top">
-      <p><strong><a href="https://github.com/2422725977/swift-cypher">⚡ SwiftCypher-4B</a></strong> · <code>Qwen3-4B · 2.33GB+</code></p>
-      <p><code>#1</code> 3B–4B Live Graph EX <code>70.83%</code> (<code>79.17%</code> ZH), <code>+10%</code> vs Neo4j Official 4B on direction traps, <code>&lt;2ms</code> AST/direction guardrail, <code>88%</code> refusal F1.</p>
-      <p>面向 Neo4j / Memgraph / GraphRAG 的双语 Cypher 模型与毫秒级方向护栏。</p>
-      <p><a href="https://github.com/2422725977/swift-cypher">GitHub</a> · <a href="https://huggingface.co/xiain/SwiftCypher-4B-GGUF">🤗 GGUF</a> · <a href="https://huggingface.co/xiain/SwiftCypher-4B-LoRA">LoRA</a></p>
+      <p><strong><a href="https://github.com/2422725977/swift-cypher">⚡ SwiftCypher-4B</a></strong> · <code>Qwen3-4B · 2.33GB+ · MCP</code></p>
+      <p><code>#1</code> 3B–4B Live Graph EX <code>70.83%</code> (<code>79.17%</code> ZH), <code>+10%</code> vs Neo4j Official 4B on direction traps, <code>&lt;2ms</code> AST/direction guardrail, <code>swiftcypher-mcp</code>, Docker &amp; CI.</p>
+      <p>面向 Neo4j / Memgraph / GraphRAG 的双语 Cypher 模型、毫秒级方向护栏与零依赖 MCP 服务。</p>
+      <p><a href="https://github.com/2422725977/swift-cypher">GitHub</a> · <a href="https://github.com/2422725977/swift-cypher/releases/tag/v0.2.0">v0.2.0</a> · <a href="https://huggingface.co/xiain/SwiftCypher-4B-GGUF">🤗 GGUF</a> · <a href="https://huggingface.co/xiain/SwiftCypher-4B-LoRA">LoRA</a></p>
     </td>
     <td width="50%" valign="top">
-      <p><strong><a href="https://github.com/2422725977/safeshell">🛡️ SafeShell-3B-v4</a></strong> · <code>Qwen2.5-Coder-3B</code></p>
-      <p><code>96.0%</code> missing-info refusal, <code>#1</code>/13 ShellCheck clean (<code>98.7%</code>), <code>92%</code> adversarial safety recall with <code>0%</code> over-refusal &amp; <code>dry_run</code> preview, <code>477ms</code> p50.</p>
-      <p>防幻觉、经 <code>bash -n</code> / ShellCheck 校验的本地终端与 AI Agent 安全护栏。</p>
-      <p><a href="https://github.com/2422725977/safeshell">GitHub</a> · <a href="https://huggingface.co/xiain/SafeShell-3B-v4-GGUF">🤗 GGUF</a> · <a href="https://huggingface.co/xiain/SafeShell-3B-v4-LoRA">LoRA</a></p>
+      <p><strong><a href="https://github.com/2422725977/safeshell">🛡️ SafeShell-3B-v4</a></strong> · <code>Qwen2.5-Coder-3B · Hook &amp; MCP</code></p>
+      <p><code>96.0%</code> missing-info refusal, <code>#1</code>/13 ShellCheck clean (<code>98.7%</code>), <code>92%</code> adversarial safety recall, <code>&lt;2ms</code> Claude Code <code>PreToolUse</code> hook &amp; <code>safesh-mcp</code>, Docker &amp; CI.</p>
+      <p>防幻觉、经 <code>bash -n</code> / ShellCheck 校验的本地终端护栏、Claude Code Hook 与 MCP 服务。</p>
+      <p><a href="https://github.com/2422725977/safeshell">GitHub</a> · <a href="https://github.com/2422725977/safeshell/releases/tag/v0.2.0">v0.2.0</a> · <a href="https://huggingface.co/xiain/SafeShell-3B-v4-GGUF">🤗 GGUF</a> · <a href="https://huggingface.co/xiain/SafeShell-3B-v4-LoRA">LoRA</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <p><strong><a href="https://github.com/2422725977/swift-sql">⚡ SwiftSQL-3B</a></strong> · <code>1.8–3.1GB · 580+ DL</code></p>
-      <p><code>98.77%</code> refusal F1 (vs <code>0%</code> Arctic-R1-7B), <code>100%</code> strict JSON, <code>4.6×</code> faster than 7B reasoning models + PostgreSQL/MySQL/SQLite read-only gateway &amp; 1-shot syntax repair.</p>
-      <p>1.8GB 起步、不瞎编字段的双语 Text-to-SQL 模型与防删库网关。</p>
-      <p><a href="https://github.com/2422725977/swift-sql">GitHub</a> · <a href="https://huggingface.co/xiain/SwiftSQL-3B-GGUF">🤗 GGUF</a> · <a href="https://huggingface.co/xiain/SwiftSQL-3B-LoRA">LoRA</a></p>
+      <p><strong><a href="https://github.com/2422725977/swift-sql">⚡ SwiftSQL-3B</a></strong> · <code>1.8–3.1GB · 580+ DL · MCP</code></p>
+      <p><code>98.77%</code> refusal F1 (vs <code>0%</code> Arctic-R1-7B), <code>100%</code> strict JSON, <code>4.6×</code> faster than 7B reasoning models + <code>swiftsql-mcp</code>, read-only <code>sqlglot</code> gateway, Docker &amp; CI.</p>
+      <p>1.8GB 起步、不瞎编字段的双语 Text-to-SQL 模型、只读防删库网关与 MCP 服务。</p>
+      <p><a href="https://github.com/2422725977/swift-sql">GitHub</a> · <a href="https://github.com/2422725977/swift-sql/releases/tag/v0.2.0">v0.2.0</a> · <a href="https://huggingface.co/xiain/SwiftSQL-3B-GGUF">🤗 GGUF</a> · <a href="https://huggingface.co/xiain/SwiftSQL-3B-LoRA">LoRA</a></p>
     </td>
     <td width="50%" valign="top">
       <p><strong><a href="https://github.com/2422725977?tab=repositories">📚 KB Agent &amp; 🎙️ TTS Workbench</a></strong> · <code>Full-Stack AI Apps</code></p>
