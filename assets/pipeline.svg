@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 242" role="img" aria-label="Guardrail Engine Live Trace">
+  <defs>
+    <linearGradient id="pipe-rainbow-wide" gradientUnits="userSpaceOnUse" x1="-840" y1="0" x2="840" y2="0">
+      <stop offset="0%" stop-color="#4285F4"/>
+      <stop offset="8.3%" stop-color="#24C1E0"/>
+      <stop offset="16.7%" stop-color="#34A853"/>
+      <stop offset="25.0%" stop-color="#FBBC04"/>
+      <stop offset="33.3%" stop-color="#EA4335"/>
+      <stop offset="41.7%" stop-color="#A142F4"/>
+      <stop offset="50.0%" stop-color="#4285F4"/>
+      <stop offset="58.3%" stop-color="#24C1E0"/>
+      <stop offset="66.7%" stop-color="#34A853"/>
+      <stop offset="75.0%" stop-color="#FBBC04"/>
+      <stop offset="83.3%" stop-color="#EA4335"/>
+      <stop offset="91.7%" stop-color="#A142F4"/>
+      <stop offset="100.0%" stop-color="#4285F4"/>
+      <animate attributeName="x1" values="-840;-480;-180;0" dur="6.2s" calcMode="spline" keyTimes="0;0.38;0.74;1" keySplines="0.45 0.05 0.25 0.98;0.55 0.08 0.35 0.95;0.35 0.05 0.65 0.95" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="840;1200;1500;1680" dur="6.2s" calcMode="spline" keyTimes="0;0.38;0.74;1" keySplines="0.45 0.05 0.25 0.98;0.55 0.08 0.35 0.95;0.35 0.05 0.65 0.95" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="pipe-rainbow-node" gradientUnits="userSpaceOnUse" x1="-420" y1="0" x2="420" y2="0">
+      <stop offset="0%" stop-color="#4285F4"/>
+      <stop offset="8.3%" stop-color="#24C1E0"/>
+      <stop offset="16.7%" stop-color="#34A853"/>
+      <stop offset="25.0%" stop-color="#FBBC04"/>
+      <stop offset="33.3%" stop-color="#EA4335"/>
+      <stop offset="41.7%" stop-color="#A142F4"/>
+      <stop offset="50.0%" stop-color="#4285F4"/>
+      <stop offset="58.3%" stop-color="#24C1E0"/>
+      <stop offset="66.7%" stop-color="#34A853"/>
+      <stop offset="75.0%" stop-color="#FBBC04"/>
+      <stop offset="83.3%" stop-color="#EA4335"/>
+      <stop offset="91.7%" stop-color="#A142F4"/>
+      <stop offset="100.0%" stop-color="#4285F4"/>
+      <animate attributeName="x1" values="-420;-200;-65;0" dur="4.4s" calcMode="spline" keyTimes="0;0.4;0.75;1" keySplines="0.42 0 0.2 1;0.55 0.05 0.3 0.95;0.4 0 0.6 1" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="420;640;775;840" dur="4.4s" calcMode="spline" keyTimes="0;0.4;0.75;1" keySplines="0.42 0 0.2 1;0.55 0.05 0.3 0.95;0.4 0 0.6 1" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="pipe-orb-l" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4285F4" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#4285F4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pipe-orb-r" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A142F4" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#A142F4" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="pipe-cardclip">
+      <rect x="1" y="1" width="838" height="240" rx="20"/>
+    </clipPath>
+    <style>
+      .pipe-f1 { animation: pipe-cycle1 12s infinite; }
+      .pipe-f2 { animation: pipe-cycle2 12s infinite; }
+      .pipe-f3 { animation: pipe-cycle3 12s infinite; }
+      @keyframes pipe-cycle1 { 0%, 30% { opacity: 1; } 33.3%, 97% { opacity: 0; } 100% { opacity: 1; } }
+      @keyframes pipe-cycle2 { 0%, 31% { opacity: 0; } 33.3%, 63.3% { opacity: 1; } 66.6%, 100% { opacity: 0; } }
+      @keyframes pipe-cycle3 { 0%, 64% { opacity: 0; } 66.6%, 96.6% { opacity: 1; } 100% { opacity: 0; } }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="838" height="240" rx="20" fill="#FFFFFF" stroke="#E8EAED"/>
+  <g clip-path="url(#pipe-cardclip)">
+    <rect x="1" y="1" width="838" height="2.5" fill="url(#pipe-rainbow-wide)"/>
+    <circle cx="90" cy="45" r="145" fill="url(#pipe-orb-l)"/>
+    <circle cx="755" cy="195" r="150" fill="url(#pipe-orb-r)"/>
+  </g>
+
+  <!-- Header with 4-point Gemini rainbow sparkle -->
+  <g transform="translate(31, 30)">
+    <path d="M 0,-7 Q 0,0 7,0 Q 0,0 0,7 Q 0,0 -7,0 Q 0,0 0,-7 Z" fill="url(#pipe-rainbow-node)"/>
+  </g>
+  <text x="45" y="34.5" font-family="&quot;Google Sans&quot;, &quot;Product Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif" font-size="13" font-weight="700" fill="#202124">Guardrail Engine · Live Trace</text>
+  <text x="814" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#5F6368">LOCAL · &lt;2MS DETERMINISTIC VERIFIER</text>
+
+  <!-- Connecting sliding-rainbow traces -->
+  <line x1="196" y1="95" x2="246" y2="95" stroke="url(#pipe-rainbow-wide)" stroke-opacity="0.58" stroke-width="2"/>
+  <line x1="406" y1="95" x2="456" y2="95" stroke="url(#pipe-rainbow-wide)" stroke-opacity="0.58" stroke-width="2"/>
+  <line x1="616" y1="95" x2="666" y2="95" stroke="url(#pipe-rainbow-wide)" stroke-opacity="0.58" stroke-width="2"/>
+
+  <!-- 3 variable-speed luminous beads: zip into Guardrail, pause briefly, burst to Strict JSON -->
+  <circle r="3.8" fill="#4285F4">
+    <animateMotion dur="3.0s" begin="0s" calcMode="spline" keyPoints="0;0.58;0.66;1" keyTimes="0;0.42;0.62;1" keySplines="0.2 0.85 0.3 1;0.4 0 0.6 1;0.65 0.05 0.2 1" repeatCount="indefinite" path="M 196,95 L 666,95"/>
+  </circle>
+  <circle r="3.8" fill="#EA4335">
+    <animateMotion dur="3.0s" begin="1.0s" calcMode="spline" keyPoints="0;0.58;0.66;1" keyTimes="0;0.42;0.62;1" keySplines="0.2 0.85 0.3 1;0.4 0 0.6 1;0.65 0.05 0.2 1" repeatCount="indefinite" path="M 196,95 L 666,95"/>
+  </circle>
+  <circle r="3.8" fill="#34A853">
+    <animateMotion dur="3.0s" begin="2.0s" calcMode="spline" keyPoints="0;0.58;0.66;1" keyTimes="0;0.42;0.62;1" keySplines="0.2 0.85 0.3 1;0.4 0 0.6 1;0.65 0.05 0.2 1" repeatCount="indefinite" path="M 196,95 L 666,95"/>
+  </circle>
+
+  <!-- Node 1: User Prompt -->
+  <rect x="26" y="60" width="170" height="70" rx="12" fill="#FFFFFF" stroke="#E8EAED"/>
+  <rect x="50" y="60" width="122" height="3" rx="1.5" fill="#4285F4"/>
+  <text x="111" y="91" text-anchor="middle" font-family="&quot;Google Sans&quot;, &quot;Product Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif" font-size="12.5" font-weight="700" fill="#202124">User Prompt</text>
+  <text x="111" y="111" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#5F6368">EN / 中文 Query</text>
+
+  <!-- Node 2: Local SLM -->
+  <rect x="246" y="60" width="160" height="70" rx="12" fill="#FFFFFF" stroke="#E8EAED"/>
+  <rect x="270" y="60" width="112" height="3" rx="1.5" fill="#A142F4"/>
+  <text x="326" y="91" text-anchor="middle" font-family="&quot;Google Sans&quot;, &quot;Product Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif" font-size="12.5" font-weight="700" fill="#1A73E8">Local SLM</text>
+  <text x="326" y="111" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#5F6368">3B–4B · GGUF</text>
+
+  <!-- Node 3: Guardrail (Centerpiece with energetic surge-and-glide rainbow border) -->
+  <rect x="451" y="55" width="170" height="80" rx="16" fill="none" stroke="url(#pipe-rainbow-node)" stroke-width="1.6" opacity="0.5">
+    <animate attributeName="opacity" values="0.22;0.82;0.22" dur="2.2s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="456" y="60" width="160" height="70" rx="12" fill="#FFFFFF" stroke="url(#pipe-rainbow-node)" stroke-width="2.2"/>
+  <text x="536" y="91" text-anchor="middle" font-family="&quot;Google Sans&quot;, &quot;Product Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif" font-size="12.8" font-weight="800" fill="#202124">Guardrail</text>
+  <text x="536" y="111" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#5F6368">AST / Lint / Schema</text>
+
+  <!-- Node 4: Strict JSON -->
+  <rect x="666" y="60" width="148" height="70" rx="12" fill="#FFFFFF" stroke="#E8EAED"/>
+  <rect x="688" y="60" width="104" height="3" rx="1.5" fill="#34A853"/>
+  <text x="740" y="91" text-anchor="middle" font-family="&quot;Google Sans&quot;, &quot;Product Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif" font-size="12.5" font-weight="700" fill="#137333">Strict JSON</text>
+  <text x="740" y="111" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#5F6368">Verified / Refused</text>
+
+  <!-- Bottom live trace readout (12s cycle) -->
+  <rect x="26" y="152" width="788" height="64" rx="12" fill="#F8F9FA" stroke="#E8EAED"/>
+  <g class="pipe-f1">
+    <text x="42" y="177" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="700" fill="#1A73E8">[1/3] SwiftCypher-4B</text>
+    <text x="204" y="177" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#5F6368">"Find Alice's purchased products"</text>
+    <text x="42" y="198" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#137333">✓ 1.4ms AST + Direction OK · #1 Live Graph EX 70.83% (79.17% ZH) · 88% Refusal F1</text>
+  </g>
+  <g class="pipe-f2" opacity="0">
+    <text x="42" y="177" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="700" fill="#7B1FA2">[2/3] SafeShell-3B-v4</text>
+    <text x="204" y="177" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#5F6368">"Stop that stuck container"</text>
+    <text x="42" y="198" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#C5221F">REFUSED · missing_info: ["container_id"] · 96.0% Refusal · 98.7% ShellCheck (#1/13)</text>
+  </g>
+  <g class="pipe-f3" opacity="0">
+    <text x="42" y="177" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="700" fill="#1A73E8">[3/3] SwiftSQL-3B</text>
+    <text x="204" y="177" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#5F6368">"查表里不存在的手机号"</text>
+    <text x="42" y="198" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#137333">✓ STRICT JSON (100%) · answerable: false · 98.77% Refusal F1 · 580+ HF Downloads</text>
+  </g>
+  <rect x="34" y="213.5" width="0" height="2.5" rx="1.25" fill="url(#pipe-rainbow-wide)">
+    <animate attributeName="width" from="0" to="772" dur="12s" repeatCount="indefinite"/>
+  </rect>
+</svg>
